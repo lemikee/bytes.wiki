@@ -1,5 +1,3 @@
-# MVP List
-
 * Business Page
 * Search / filters
 * Reviews / ratings
