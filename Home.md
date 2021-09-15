@@ -14,3 +14,5 @@ Welcome to the bytes wiki!
 + [Wireframes] (wireframes)
 
 https://github.com/lemikee/bytes/wiki/Backend-Routes#backend-routes
+
+[test](https://github.com/lemikee/bytes/wiki/Frontend-Routes-and-Components#components)
