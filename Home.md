@@ -6,7 +6,7 @@ Welcome to the bytes wiki!
 
 ## Table of Contents
 
-+ [MVP list] (mvp-list)
++ [MVP list] (wiki/mvp-list)
 + [Schema] (schema)
 + [Routes] (routes)
 + [Sample State] (sample-state)
