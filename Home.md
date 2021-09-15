@@ -6,7 +6,7 @@ Welcome to the bytes wiki!
 
 ## Table of Contents
 
-+ [MVP list(https://github.com/lemikee/bytes/wiki/MVP-List#mvp-list)
++ [MVP list](https://github.com/lemikee/bytes/wiki/MVP-List#mvp-list)
 + [Schema](https://github.com/lemikee/bytes/wiki/Database-Schema#database-schema)
 + [Routes](https://github.com/lemikee/bytes/wiki/Frontend-Routes-and-Components#frontend-routes)
 + [Sample State](https://github.com/lemikee/bytes/wiki/Sample-State#sample-state)
