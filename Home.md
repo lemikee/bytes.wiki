@@ -12,7 +12,3 @@ Welcome to the bytes wiki!
 + [Sample State](https://github.com/lemikee/bytes/wiki/Sample-State#sample-state)
 + [Component Hierarchy](https://github.com/lemikee/bytes/wiki/Frontend-Routes-and-Components#components)
 + [Wireframes](wireframes)
-
-https://github.com/lemikee/bytes/wiki/Backend-Routes#backend-routes
-
-[test](https://github.com/lemikee/bytes/wiki/Frontend-Routes-and-Components#components)
