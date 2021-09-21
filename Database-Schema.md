@@ -23,6 +23,7 @@
 | `address`       	| string       	| not null                       	|
 | `city_id`       	| string       	| foreign_key, not null, indexed 	|
 | `zip_code`      	| integer      	| not null                       	|
+| `state`       	| string      	| not null                       	|
 | `hours`         	| string       	| not null                       	|
 | `description`   	| text         	| not null, indexed, unique      	|
 | `created_at`    	| datetime     	| not null                       	|
@@ -40,6 +41,8 @@
 | `created_at`    	| datetime     	| not null                       	|
 | `updated_at`    	| datetime     	| not null                       	|
 
+* `cuisine` has many `businesses`
+
 ## `business_cuisine` (joins)
 | **Column Name** 	| **Datatype** 	| **Details**                    	|
 |-----------------	|--------------	|--------------------------------	|
@@ -48,6 +51,9 @@
 | `cuisine_id`    	| integer      	| foreign_key, not null, indexed 	|
 | `created_at`    	| datetime     	| not null                       	|
 | `updated_at`    	| datetime     	| not null                       	|
+
+* `business_cuisine` belongs to a `business`
+* `business_cuisine` belongs to a `cuisine`
 
 ## `reviews`
 | **Column Name** 	| **Datatype** 	| **Details**                    	|
