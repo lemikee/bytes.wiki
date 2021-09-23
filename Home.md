@@ -11,4 +11,3 @@ Welcome to the bytes wiki!
 + [Frontend Routes](https://github.com/lemikee/bytes/wiki/Frontend-Routes)
 + [Backend Routes](backend-routes)
 + [Sample State](sample-state)
-+ [Wireframes](wireframes)
