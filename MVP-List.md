@@ -29,6 +29,8 @@ Bytes, a Yelp clone, is a social media application that allows users to discover
 **7. Search/Filters (10/05/2021, 0.5 days)**
 * Users can utilize a search bar to find restaurants by location
 
+**8. Production README(10/08/2021, 0.5 days)**
+
 ### Bonus
 ***
 
