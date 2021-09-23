@@ -1,24 +1,24 @@
 ## Frontend Routes
 
 * `/`
-  * Splash
+  * `Splash`
 * `/login`
-  * SessionForm
+  * `SessionForm`
 * `/signup`
-  * SessionForm
+  * `SessionForm`
 * `/users/:userId`
-  * UserDetails
-  * ReviewsIndex
-    * ReviewsIndexItem
+  * `UserDetails`
+  * `ReviewsIndex`
+    * `ReviewsIndexItem`
 * `/businesses`
-  * BusinessIndex
-    * BusinessIndexItem
-  * Map
+  * `BusinessIndex`
+    * `BusinessIndexItem`
+  * `Map`
 * `/businesses/:businessId`
-  * BusinessDetails
-  * ReviewsIndex
-    * ReviewsIndexItem
+  * `BusinessDetails`
+  * `ReviewsIndex`
+    * `ReviewsIndexItem`
 * `/businesses/:businessId/reviews/new`
-  * ReviewForm
+  * `ReviewForm`
 * `/businesses/:businessId/reviews/edit`
-  * ReviewForm
+  * `ReviewForm`
