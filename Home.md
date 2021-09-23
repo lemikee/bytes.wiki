@@ -8,8 +8,7 @@ Welcome to the bytes wiki!
 
 + [MVP list](mvp-list)
 + [Schema](https://github.com/lemikee/bytes/wiki/Database-Schema#database-schema)
-+ [Frontend Routes](https://github.com/lemikee/bytes/wiki/Frontend-Routes-and-Components#frontend-routes)
++ [Frontend Routes](https://github.com/lemikee/bytes/wiki/Frontend-Routes
 + [Backend Routes](backend-routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](https://github.com/lemikee/bytes/wiki/Frontend-Routes-and-Components#components)
 + [Wireframes](wireframes)
