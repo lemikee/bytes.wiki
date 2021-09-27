@@ -18,14 +18,16 @@
 | **Column Name** 	| **Datatype** 	| **Details**                    	|
 |-----------------	|--------------	|--------------------------------	|
 | `id`            	| integer      	| primary key, not null, indexed 	|
-| `business_name` 	| string       	| not null                       	|
+| `business_name` 	| string       	| not null, indexed                     |
 | `cuisine_id`       	| integer      	| foreign_key, not null, indexed 	|
-| `address`       	| string       	| not null                       	|
-| `city_id`       	| string       	| foreign_key, not null, indexed 	|
+| `address`       	| string       	| not null, indexed                     |
+| `city_id`       	| integer       | foreign_key, not null, indexed 	|
 | `zip_code`      	| integer      	| not null                       	|
 | `state`       	| string      	| not null                       	|
 | `hours`         	| string       	| not null                       	|
 | `description`   	| text         	| not null, indexed, unique      	|
+| `long`      	| integer      	| not null                       	|
+| `lat`      	| integer      	| not null                       	|
 | `created_at`    	| datetime     	| not null                       	|
 | `updated_at`    	| datetime     	| not null                       	|
 
@@ -37,7 +39,7 @@
 | **Column Name** 	| **Datatype** 	| **Details**                    	|
 |-----------------	|--------------	|--------------------------------	|
 | `id`            	| integer      	| primary key, not null, indexed 	|
-| `cuisine`          	| string       	| not null                       	|
+| `cuisine`          	| string       	| not null, indexed, unique             |
 | `created_at`    	| datetime     	| not null                       	|
 | `updated_at`    	| datetime     	| not null                       	|
 
